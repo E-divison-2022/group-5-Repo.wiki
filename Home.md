@@ -1,6 +1,8 @@
 # Engineering Exploration E5
 ## Welcome to the KLE'S E5-ENGINEERING EXPLORATION
 ### Staff incharge: Uma Patil
+## Industrial Automation.
+#### Need Statement :A civil contractor wants a machine that separates granules from fine particles (Sand sieving for construction).
 |SI No| Name | Branch | Address | Hobbies | photo |
 |-----|------|--------|---------|---------|-------|
 |1|Ashwini Guddadmani|Computer science|Achar Galli Killa gokak|Sketching,dancing,coding|![Ashwini git](https://user-images.githubusercontent.com/105476411/168627324-c59ad2f2-9d18-476e-9398-68159e9955bf.jpg)|
