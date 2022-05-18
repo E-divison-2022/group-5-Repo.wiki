@@ -7,5 +7,5 @@
 |-----|------|--------|---------|---------|-------|
 |1|Ashwini Guddadmani|Computer science|Achar Galli Killa gokak|Sketching,dancing|![Ashwini git](https://user-images.githubusercontent.com/105476411/168627324-c59ad2f2-9d18-476e-9398-68159e9955bf.jpg)|
 |2|Bhavani Tadmeri|Electronics and communication|Sarojini street, Devadurga|Reading books|![bhava tad](https://user-images.githubusercontent.com/105476412/168639711-7cd4c5ee-3b7d-48a3-9842-f904e91cb297.jpeg)|
-|3|Akshay Malawade|EE|Shirghur|Playing games|![](https://github.com/E-divison-2022/group-5-Repo/blob/main/IMG_20220517_132259%20(1).jpg)
+|3|Akshay Malawade|Electronics and Electrical|Shirghur|Playing games|![](https://github.com/E-divison-2022/group-5-Repo/blob/main/IMG_20220517_132259%20(1).jpg)
 
