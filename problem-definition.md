@@ -37,8 +37,34 @@
 # Problem definition version 1.1
 Design a automatic sand sieving machine which is able to do accurate sieving.It should be easy to use and portable one.
 
+##Prepare a list of design constraints
 
-|
+          Table 4:Identified constraints 
+
+
+|SI.no|Constraints|
+|-----|-----------|
+|1|Machine should be less weighted|
+|2|Dimensions 3*2*1.5|
+|3|Machine should sieve coarse sand|
+|4|Machine should run atleast two hours|
+|5|It must be made up of non toxic materials|
+|6|Cost of the machine should be within Rs-3000|
+|7|
+
+
+
+## 1.5 Identifying Client's Functions
+|SI.no|Functins|
+|-----|--------|
+|1|Reciveing of sand|
+|2|Automation|
+|3|Sieving and Collection of sand|
+|4|Portable|
+
+
+
+
 
 
  
