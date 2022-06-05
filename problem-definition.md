@@ -37,7 +37,8 @@
 # Problem definition version 1.1
 Design a automatic sand sieving machine which is able to do accurate sieving.It should be easy to use and portable one.
 
-##Prepare a list of design constraints
+## 1.4 Constraints
+## Prepare a list of design constraints
 
           Table 4:Identified constraints 
 
@@ -45,16 +46,17 @@ Design a automatic sand sieving machine which is able to do accurate sieving.It 
 |SI.no|Constraints|
 |-----|-----------|
 |1|Machine should be less weighted|
-|2|Dimensions 3*2*1.5|
+|2|Dimensions 3:2:1.5|
 |3|Machine should sieve coarse sand|
 |4|Machine should run atleast two hours|
 |5|It must be made up of non toxic materials|
 |6|Cost of the machine should be within Rs-3000|
-|7|
-
-
+### Problem definition version 1.2
+Design a automatic sand sieveing machine which is able to do accurate sieveing.It should be easy to use and portable one.Machine should not exceed the dimensions of 3:2:1.5,should be of light weight,it should sieve corase sand ,it should work atleast for 2hours ,material should be non toxic and budget to build should not exceed 3000/-
 
 ## 1.5 Identifying Client's Functions
+step 1:Prepare a list of design functions
+    Table 5:Identified Functions
 |SI.no|Functins|
 |-----|--------|
 |1|Reciveing of sand|
@@ -62,6 +64,8 @@ Design a automatic sand sieving machine which is able to do accurate sieving.It 
 |3|Sieving and Collection of sand|
 |4|Portable|
 
+### problem definition version 1.3:-
+Design a automatic sand sieveing machine which is able to do accurate sieveing .It should be easy to use and portable one.Machine should not exceed the dimensions of 3:2:1.5,should be of light weight ,it should sieve corase sand,it should work atleast for 2hours,materials should be non toxic and budget to build should not exceed 3000/-.Machine should function the reciveing of sand ,Automated seveing, collection of sand.
 
 
 
