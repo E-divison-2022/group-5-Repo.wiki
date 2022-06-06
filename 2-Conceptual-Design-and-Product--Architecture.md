@@ -27,9 +27,9 @@
 
 |3|Vibration of strainer|
 
-|4|Vibration Functioning through|![battery](https://user-images.githubusercontent.com/105476412/172211655-472acf2c-0911-4dbf-9b70-8f58ae2cc45f.jpg)| 
-|5|Collection of sand|![motor](https://user-images.githubusercontent.com/105476412/172211997-50e75774-7893-4d7e-9789-e04a9cc3d1ab.jpg)|
-
+|4|Vibration Functioning through|![battery](https://user-images.githubusercontent.com/105476412/172211655-472acf2c-0911-4dbf-9b70-8f58ae2cc45f.jpg)|![motor](<img src="https://user-images.githubusercontent.com/105476412/172211997-50e75774-7893-4d7e-9789-e04a9cc3d1ab.jpg" width=200 height=200>|
+ 
+|5|Collection of sand|
 ### 2.6 Concept Generation
 ## 2.6.1 Concept 1
 ![WhatsApp Image 2022-06-05 at 10 56 15 PM](https://user-images.githubusercontent.com/105476411/172062865-251de838-865d-4c88-9e45-548a3bc910d0.jpeg)
