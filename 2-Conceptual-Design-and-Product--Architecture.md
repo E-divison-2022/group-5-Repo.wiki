@@ -23,13 +23,12 @@
 |SI NO|Functions|Mean1|Mean2|Mean3|Mean4|
 |-----|---------|-----|-----|-----|-----|
 |1|Receiving of sand|
-|2|Strainer|
+|2|Strainer|![image](https://user-images.githubusercontent.com/105476412/172182392-3358d71c-55ad-467e-8e9a-577fc32b925b.png)|
+|3|For Cleaning|Sieving Brushes|![image](https://user-images.githubusercontent.com/105476632/172212914-82418af0-1464-490b-bb60-882955a89fad.png)
+|4|Vibration of strainer|![image](https://user-images.githubusercontent.com/105476412/172181545-3edb7a57-839f-40c3-b4cc-ca3123794f88.png)|
+|5|Vibration Functioning through|![image](https://user-images.githubusercontent.com/105476632/172213973-644d66ee-99dc-4b59-b560-47cf2c66f8ed.png)|
+|6|Collection of sand|![image](https://user-images.githubusercontent.com/105476632/172216468-7a8cd30a-61c6-42de-b36a-8251c5a75e7d.png)
 
-|3|Vibration of strainer|
-
-|4|Vibration Functioning through|![battery](https://user-images.githubusercontent.com/105476412/172211655-472acf2c-0911-4dbf-9b70-8f58ae2cc45f.jpg)|![motor](<img src="https://user-images.githubusercontent.com/105476412/172211997-50e75774-7893-4d7e-9789-e04a9cc3d1ab.jpg" width=200 height=200>|
- 
-|5|Collection of sand|
 ### 2.6 Concept Generation
 ## 2.6.1 Concept 1
 ![WhatsApp Image 2022-06-05 at 10 56 15 PM](https://user-images.githubusercontent.com/105476411/172062865-251de838-865d-4c88-9e45-548a3bc910d0.jpeg)
