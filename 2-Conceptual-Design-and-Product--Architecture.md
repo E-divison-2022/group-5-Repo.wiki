@@ -28,7 +28,7 @@
 |3|Vibration of strainer|
 
 |4|Vibration Functioning through|![battery](https://user-images.githubusercontent.com/105476412/172211655-472acf2c-0911-4dbf-9b70-8f58ae2cc45f.jpg)| 
-|5|Collection of sand|
+|5|Collection of sand|![motor](https://user-images.githubusercontent.com/105476412/172211997-50e75774-7893-4d7e-9789-e04a9cc3d1ab.jpg)|
 
 ### 2.6 Concept Generation
 ## 2.6.1 Concept 1
