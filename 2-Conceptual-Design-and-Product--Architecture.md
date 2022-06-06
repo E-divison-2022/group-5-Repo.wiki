@@ -24,7 +24,8 @@
 |-----|---------|-----|-----|-----|-----|
 |1|Receiving of sand|
 |2|Strainer|
-|3|Vibration of strainer|
+|3|Vibration of strainer|![image](https://user-images.githubusercontent.com/105476412/172181545-3edb7a57-839f-40c3-b4cc-ca3123794f88.png)|
+
 |4|Vibration Functioning through| 
 |5|Collection of sand|
 
