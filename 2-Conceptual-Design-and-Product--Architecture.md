@@ -23,11 +23,11 @@
 |SI NO|Functions|Mean1|Mean2|Mean3|Mean4|
 |-----|---------|-----|-----|-----|-----|
 |1|Receiving of sand|
-|2|Strainer|![image](https://user-images.githubusercontent.com/105476412/172182392-3358d71c-55ad-467e-8e9a-577fc32b925b.png)|
+|2|Strainer|
 
-|3|Vibration of strainer|![image](https://user-images.githubusercontent.com/105476412/172181545-3edb7a57-839f-40c3-b4cc-ca3123794f88.png)|
+|3|Vibration of strainer|
 
-|4|Vibration Functioning through| 
+|4|Vibration Functioning through|![battery](https://user-images.githubusercontent.com/105476412/172211655-472acf2c-0911-4dbf-9b70-8f58ae2cc45f.jpg)| 
 |5|Collection of sand|
 
 ### 2.6 Concept Generation
