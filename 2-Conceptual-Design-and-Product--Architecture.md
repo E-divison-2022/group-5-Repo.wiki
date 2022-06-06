@@ -20,7 +20,7 @@
 5. Collection of coarsed sand
 6. Removal of unwanted materials 
 ### 2.5 Establishing Means -Morphological Chart
-|SI NO|Functions|Mean1|Mean2|Mean3|Mean4|
+0|SI NO|Functions|Mean1|Mean2|Mean3|Mean4|
 |-----|---------|-----|-----|-----|-----|
 |1|Receiving of sand|
 |2|Strainer|![image](https://user-images.githubusercontent.com/105476412/172182392-3358d71c-55ad-467e-8e9a-577fc32b925b.png)|
