@@ -11,7 +11,8 @@
 |7|Pushing of unwanted materials to the ground through vibration|
 
 ### 2.2 Function Tree
-![2022-06-07 (2)](https://user-images.githubusercontent.com/105476412/172413373-e2382e9a-0785-471f-92b4-0d77dba943b1.png)
+![bhavani](https://user-images.githubusercontent.com/105476412/172414630-ba2aed16-82b8-41f0-b5a8-84cbc70e5a9f.png)
+
  2.3 Functional Clustering 
 ### 2.4 Sub Systems Identified
 1. Receiving of sand
