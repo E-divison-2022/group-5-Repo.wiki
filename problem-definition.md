@@ -8,7 +8,7 @@
  |2|Do you want it for multipurpose?|No|Function|
 |3|What type of machine do you want automatic or semiautomatic?|Automatic|Objective|
 |4|Do you want fine or coarse sieved sand?|Coarse|Function|
-|5|What dimensions do you want?|          |Constraint|
+|5|What dimensions do you want?|3:2:1.5|Constraint|
 |6|Do you want containers to collect the sand?|Yes|Constraint|
 |7|Do you want a portable one?|Yes|Constraint|
 |8|How much weight should it hold?|1kg|Constraint|
