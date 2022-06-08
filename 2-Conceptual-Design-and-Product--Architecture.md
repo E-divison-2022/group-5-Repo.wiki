@@ -13,8 +13,12 @@
 ### 2.2 Function Tree
 ![bhavani](https://user-images.githubusercontent.com/105476412/172414630-ba2aed16-82b8-41f0-b5a8-84cbc70e5a9f.png)
 
- 2.3 Functional Clustering 
-### 2.4 Sub Systems Identified
+ 2.3 Functional Clustering
+![hjk](https://user-images.githubusercontent.com/105476412/172681271-c3c858e3-a75f-4b8a-a1ea-1c2e380886e2.jpeg)
+![hjk](https://user-images.githubusercontent.com/105476412/172681272-9b3172bc-44be-4984-8337-1667018e0d2d.jpeg)
+
+
+ ### 2.4 Sub Systems Identified
 1. Receiving of sand
 2. Deposition of sand on the strainer
 3. Automation of strainer using motor
