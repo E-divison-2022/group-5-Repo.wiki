@@ -13,7 +13,7 @@
 ### 2.2 Function Tree
 ![bhavani](https://user-images.githubusercontent.com/105476412/172414630-ba2aed16-82b8-41f0-b5a8-84cbc70e5a9f.png)
 
- 2.3 Functional Clustering
+ ### 2.3 Functional Clustering
 ![hjk](https://user-images.githubusercontent.com/105476412/172681271-c3c858e3-a75f-4b8a-a1ea-1c2e380886e2.jpeg)
 
 
@@ -40,6 +40,11 @@
 ![WhatsApp Image 2022-06-05 at 10 56 15 PM](https://user-images.githubusercontent.com/105476411/172062865-251de838-865d-4c88-9e45-548a3bc910d0.jpeg)
 ## 2.6.2 Concept 2
 ![exp51](https://user-images.githubusercontent.com/105476411/172062986-6f7d04e8-2025-43d1-bc8b-ffcfd5f31824.jpg)
+## 2.6.3 Concept 3
+![image](https://user-images.githubusercontent.com/105476411/172683642-c91339cd-ea08-4aab-802c-45de045f35f4.png)
+
+
+
 
 
 
