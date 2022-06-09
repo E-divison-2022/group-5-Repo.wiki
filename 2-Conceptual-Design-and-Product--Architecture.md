@@ -14,7 +14,8 @@
 ![bhavani](https://user-images.githubusercontent.com/105476412/172414630-ba2aed16-82b8-41f0-b5a8-84cbc70e5a9f.png)
 
  ### 2.3 Functional Clustering
-![hjk](https://user-images.githubusercontent.com/105476412/172681271-c3c858e3-a75f-4b8a-a1ea-1c2e380886e2.jpeg)
+
+![bhV](https://user-images.githubusercontent.com/105476412/172821937-6d78d7e2-a0c6-426a-a43b-d434c3ddbad7.jpeg)
 
 
 
