@@ -42,6 +42,8 @@
 ![exp51](https://user-images.githubusercontent.com/105476411/172062986-6f7d04e8-2025-43d1-bc8b-ffcfd5f31824.jpg)
 ## 2.6.3 Concept 3
 ![image](https://user-images.githubusercontent.com/105476411/172683642-c91339cd-ea08-4aab-802c-45de045f35f4.png)
+## Concept 4
+![image](https://user-images.githubusercontent.com/105476632/172782245-dc87571e-4a5c-4cec-839a-8aaa69f3b4fc.png)
 
 
 
