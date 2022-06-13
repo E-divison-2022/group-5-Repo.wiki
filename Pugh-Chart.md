@@ -30,8 +30,8 @@
 ### Concept-2
 |Design Objective|Point|Justification|
 |----------------|-----|-------------|
-|Safety|6|There is a wooden covering around the siever, the motor has an insulated handle|
-|Ease of use|5|Wheels are provided for easy transport,sand can easily be sieved|
+|Safety|6|There is a wooden covering around the siever, and the motor has an insulated handle|
+|Ease of use|5|sand can easily be sieved, Wheels are provided for easy transport|
 |Ease of standard parts|4|Involves some standard parts such as motor, bearings, wheels|
 |Cost|5|All the parts are cost effective|
 |Asthetics|4|Model made up of wooden with easily separatable sand and unwanted materials| 
@@ -44,10 +44,10 @@
 |Design Objective|Point|Justification|
 |----------------|-----|-------------|
 |Safety|5||
-|Ease of use|4|Sand can manually be added on the strainer,easily transportable|
+|Ease of use|4|Sand can manually be added on the strainer, easily transportable|
 |Cost|6|All the components are cost effective|
-|Asthetics|3|It is simple model made up of wooden and metal|
-|Maintanence|3|All the components such as motor ,wheels are maintained at good condition| 
+|Asthetics|3|It is a simple model made up of wooden and metal|
+|Maintanence|3|All the components such as motor , and wheels are maintained in good condition| 
 |Installation|4|Machine can be easily installed| 
 |Space|5|Takes less space|
 
