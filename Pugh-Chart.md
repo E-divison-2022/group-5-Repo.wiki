@@ -1,16 +1,16 @@
 |Design objectives|points|Concept 1|concept 2|Concept 3|
 |-----------------|------|---------|---------|---------|
-|Safety|8|
-|Ease of use|9|
-|Use of standard part|4|
-|Cost|3|
-|Asthetics|3|
-|Maintainence|5|
-|Installation|3|
-|Space|5|
-|+ score|-|
-|-score|-|
-|Total|-|
+|Safety|8|+|++|++|
+|Ease of use|9|+|++|++|
+|Use of standard part|4|++|-|-|
+|Cost|3|++|+|+|
+|Asthetics|3|-|+|++|
+|Maintainence|5|--|++|+|
+|Installation|3|+|+|-|
+|Space|5|+|-|-|
+|+ score|-|8|9|8|
+|-score|-|3|2|3|
+|Total|-|5|7|5|
 
 ### Juctification:
 ## Concept-1
