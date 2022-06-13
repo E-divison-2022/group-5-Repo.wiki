@@ -1,3 +1,4 @@
+### 3.PUGH CHART
 |Design objectives|points|Concept 1|concept 2|Concept 3|
 |-----------------|------|---------|---------|---------|
 |Safety|8|+|++|++|
@@ -6,7 +7,7 @@
 |Cost|3|++|+|+|
 |Asthetics|3|-|+|++|
 |Maintainence|5|--|++|+|
-|Installation|3|+|+|-|
+|Installation|3|+|+|+|
 |Space|5|+|-|-|
 |+ score|-|8|9|8|
 |-score|-|3|2|3|
@@ -16,43 +17,39 @@
 ## Concept-1
 |Design Objective|Point|Justification|
 |----------------|-----|-------------|
-|Safety|
-|Ease of use|
-|Cost|
-|Asthetics|
-|Maintainence|
-|Installation|
-|Space|
-|+Score|
-|-Score|
-|Total|
+|Safety|4|Datum| 
+|Ease of use|3|Datum|
+|Ease of standard parts|3|Datum|
+|Cost|6|Datum|
+|Asthetics|2|Datum|
+|Maintainence|4|Datum|
+|Installation|2|Datum|
+|Space|4|Datum|
+
 
 ### Concept-2
 |Design Objective|Point|Justification|
 |----------------|-----|-------------|
-|Safety|
-|Ease of use|
-|Cost|
-|Asthetics|
-|Maintanenice|
-|Installation|
-|Space|
-|+Score|
-|-Score|
-|Total|
+|Safety|6|There is a wooden covering around the siever, the motor has an insulated handle|
+|Ease of use|5|Wheels are provided for easy transport,sand can easily be sieved|
+|Ease of standard parts|4|Involves some standard parts such as motor, bearings, wheels|
+|Cost|5|All the parts are cost effective|
+|Asthetics|4|Model made up of wooden with easily separatable sand and unwanted materials| 
+|Maintanenice|4|Machine can easily be maintained at good condition and durable|
+|Installation|5|Can be easily accessible at the site of construction, model has components that can be easily installed|
+|Space|5|Won't take more space |
+
 
 ### Concept-3
 |Design Objective|Point|Justification|
 |----------------|-----|-------------|
-|Safety|
-|Ease of use|
-|Cost|
-|Asthetics|
-|Maintanence|
-|Installation|
-|Space|
-|+score|
-|-Score|
-|Total|
+|Safety|5||
+|Ease of use|4|Sand can manually be added on the strainer,easily transportable|
+|Cost|6|All the components are cost effective|
+|Asthetics|3|It is simple model made up of wooden and metal|
+|Maintanence|3|All the components such as motor ,wheels are maintained at good condition| 
+|Installation|4|Machine can be easily installed| 
+|Space|5|Takes less space|
+
 
 
