@@ -35,7 +35,7 @@
 |4|Collection of sand|<img src="https://user-images.githubusercontent.com/105476632/172216468-7a8cd30a-61c6-42de-b36a-8251c5a75e7d.png" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476632/173498112-9fff7be7-7ae8-4200-853b-9400e5d0ba14.png" width=200 height=200>|
 
 
-### **2.6 Concept Generation
+### 2.6 Concept Generation
 ## 2.6.1 Concept 1
 <img src="https://user-images.githubusercontent.com/105476411/172062865-251de838-865d-4c88-9e45-548a3bc910d0.jpeg" width=500 height=500>
 
