@@ -1,5 +1,5 @@
 ### Establishing Functions
-  Table 1:List Of all identified functions
+  Table 6:List Of all identified functions
 |SI NO|Functions|
 |-----|---------|
 |1|Receiving of sand|
