@@ -43,7 +43,7 @@
 ### Concept-3
 |Design Objective|Point|Justification|
 |----------------|-----|-------------|
-|Safety|5||
+|Safety|5|Siever is covered with wooden|
 |Ease of use|4|Sand can manually be added on the strainer, easily transportable|
 |Cost|6|All the components are cost effective|
 |Asthetics|3|It is a simple model made up of wooden and metal|
