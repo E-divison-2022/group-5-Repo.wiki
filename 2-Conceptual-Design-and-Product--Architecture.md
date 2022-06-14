@@ -27,13 +27,14 @@
 5. Collection of coarsed sand
 6. Removal of unwanted materials 
 ### 2.5 Establishing Means -Morphological Chart
-|SI NO|Functions|Mean1|Mean2|Mean3|Mean4|
-|-----|---------|-----|-----|-----|-----|
-|1|Receiving of sand|
-|2|Strainer|![image](https://user-images.githubusercontent.com/105476412/172182392-3358d71c-55ad-467e-8e9a-577fc32b925b.png)|
-|3|Vibration of strainer|
-|4|Vibration Functioning through|![image](https://user-images.githubusercontent.com/105476632/172213973-644d66ee-99dc-4b59-b560-47cf2c66f8ed.png)|![image](https://user-images.githubusercontent.com/105476411/173372764-f4f381c4-0a9c-4352-8953-28eb57ce7336.png)|
-|5|Collection of sand|![image](https://user-images.githubusercontent.com/105476632/172216468-7a8cd30a-61c6-42de-b36a-8251c5a75e7d.png)|
+|SI NO|Functions|Mean1|Mean2|
+|-----|---------|-----|-----|
+|1|Receiving of sand|![image](https://user-images.githubusercontent.com/105476632/173495894-5f1595b2-fbb9-4397-b78c-41bace434f2c.png)|![image](https://user-images.githubusercontent.com/105476632/173496799-efc961ed-cd11-4766-a8f5-b04199fe00e6.png)
+|2|Strainer|![image](https://user-images.githubusercontent.com/105476412/172182392-3358d71c-55ad-467e-8e9a-577fc32b925b.png)|![image](https://user-images.githubusercontent.com/105476632/173497814-2abb8bdd-2948-4f5c-bb9e-19bac8b059a9.png)|
+|3|Vibration Functioning through|![image](https://user-images.githubusercontent.com/105476632/172213973-644d66ee-99dc-4b59-b560-47cf2c66f8ed.png)|![image](https://user-images.githubusercontent.com/105476411/173372764-f4f381c4-0a9c-4352-8953-28eb57ce7336.png)|
+|4|Collection of sand|![image](https://user-images.githubusercontent.com/105476632/172216468-7a8cd30a-61c6-42de-b36a-8251c5a75e7d.png)|
+![image](https://user-images.githubusercontent.com/105476632/173498112-9fff7be7-7ae8-4200-853b-9400e5d0ba14.png)
+
 
 ### 2.6 Concept Generation
 ## 2.6.1 Concept 1
