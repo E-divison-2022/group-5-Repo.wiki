@@ -4,11 +4,10 @@
 |-----|---------|
 |1|Receiving of sand|
 |2|Even deposition of sand on the strainer|
-|3|Sieveing of coarse sand|
-|4|working of motor|
-|5|Vibration of strainer|
-|6|collection of sand|
-|7|Pushing of unwanted materials to the ground through vibration|
+|3|Sieving of coarse sand|
+|4|Vibration of strainer|
+|5|collection of sand|
+|6|Pushing of unwanted materials to the ground through vibration|
 
 ### 2.2 Function Tree
 ![bhavani](https://user-images.githubusercontent.com/105476412/172414630-ba2aed16-82b8-41f0-b5a8-84cbc70e5a9f.png)
