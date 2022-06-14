@@ -1,17 +1,17 @@
 ### 3.PUGH CHART
 |Design objectives|points|Concept 1|concept 2|Concept 3|
 |-----------------|------|---------|---------|---------|
-|Safety|8|+|++|++|
-|Ease of use|9|+|++|++|
-|Use of standard part|4|++|-|-|
-|Cost|3|++|+|+|
-|Asthetics|3|-|+|++|
-|Maintainence|5|--|++|+|
-|Installation|3|+|+|+|
-|Space|5|+|-|-|
-|+ score|-|8|9|8|
-|-score|-|3|2|3|
-|Total|-|5|7|5|
+|Safety|8|Datum|++|++|
+|Ease of use|9|Datum|++|++|
+|Use of standard part|4|Datum|-|-|
+|Cost|3|Datum|+|+|
+|Asthetics|3|Datum|+|++|
+|Maintainence|5|Datum|++|+|
+|Installation|3|Datum|+|+|
+|Space|5|Datum|-|-|
+|+ score|-|0|9|8|
+|-score|-|0|2|3|
+|Total|-|0|7|5|
 
 ### Juctification:
 ## Concept-1
@@ -50,6 +50,8 @@
 |Maintanence|3|All the components such as motor , and wheels are maintained in good condition| 
 |Installation|4|Machine can be easily installed| 
 |Space|5|Takes less space|
+
+### Concept Selection
 
 
 
