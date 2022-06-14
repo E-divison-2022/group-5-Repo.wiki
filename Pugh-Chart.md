@@ -51,7 +51,8 @@
 |Installation|4|Machine can be easily installed| 
 |Space|5|Takes less space|
 
-### Concept Selection
+### **Concept selection**
+![exp51](https://user-images.githubusercontent.com/105476411/172062986-6f7d04e8-2025-43d1-bc8b-ffcfd5f31824.jpg)
 
 
 
