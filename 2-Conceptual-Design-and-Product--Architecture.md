@@ -2,10 +2,10 @@
   Table 6:List Of all identified functions
 |SI NO|Functions|
 |-----|---------|
-|1|Receiving of sand|
+|1|Pouring of sand|
 |2|Even deposition of sand on the strainer|
-|3|Sieving of coarse sand|
-|4|Vibration of strainer|
+|3|Vibration of strainer|
+|4|Sieving of coarse sand|
 |5|collection of sand|
 |6|Pushing of unwanted materials to the ground through vibration|
 
@@ -19,12 +19,12 @@
 
 
  ### 2.4 Sub Systems Identified
-1. Receiving of sand
-2. Deposition of sand on the strainer
-3. Automation of strainer using motor
-4. Vibration of strainer using bearing and spring system
-5. Collection of coarsed sand
-6. Removal of unwanted materials 
+1. Pouring of sand.
+2. Deposition of sand on the strainer.
+3. Vibration of strainer using bearing and spring system.
+4. Automation of strainer using motor.
+5. Collection of coarsed sand.
+6. Removal of unwanted materials.
 ### 2.5 Establishing Means -Morphological Chart
 |SI NO|Functions|Mean1|Mean2|
 |-----|---------|-----|-----|
