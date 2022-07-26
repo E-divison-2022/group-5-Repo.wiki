@@ -12,9 +12,9 @@
 ### 2.2 Function Tree
 ![bhavani](https://user-images.githubusercontent.com/105476412/172414630-ba2aed16-82b8-41f0-b5a8-84cbc70e5a9f.png)
 
- ### 2.3 Functional Clustering
+ ### 2.3 Functional Cluster
+![image](https://user-images.githubusercontent.com/105476412/180995500-4781d39c-b4f2-44b0-af0f-8de33165eaf4.png)
 
-![bhV](https://user-images.githubusercontent.com/105476412/172821937-6d78d7e2-a0c6-426a-a43b-d434c3ddbad7.jpeg)
 
 
 
