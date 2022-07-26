@@ -3,7 +3,7 @@
 ### Staff incharge: Uma Patil
 |Staff incharge|Photo|
 |--------------|-----|
-|Uma patil|
+|Uma patil|![](https://github.com/E-divison-2022/group-5-Repo/blob/main/uma.png)|
 
 ## Industrial Automation.
 #### Need Statement :A civil contractor wants a machine that separates granules from fine particles (Sand sieving for construction).
