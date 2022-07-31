@@ -1,67 +1,72 @@
 
 
 ### CALCULATIONS
-## Wooden strip 1
+
 # Dimensions 1
-l=45.72cm
-b=2.5cm
-h=2.5cm
+l=34cm
+b=27cm
+h=2cm
+
+one metal strip
+l=34cm
+b=2cm
+h=2cm
 
 ## Volume for 4 pieces
-V=45.72*2.5*2.5=285.75cm3
-V1=4*285.75=1143cm3
+V=time taken to come out of the hollow cuboid
 
-# Dimensions 2
-l=30.08cm
-b=2.5cm
-h=2.5cm
+V=0.42 *34=14.28cm3
+
+V1=4 *14.28=57.12cm3
+
+# Dimensions 2 of second metal strip
+l=27cm
+b=2cm
+h=2cm
+
+## Volume for 3 pieces
+v=0.40 *27=10.8cm3
+
+V2=3 *10.8=56.2cm3
+
+# Dimensions for 3rd metal strip
+l=32cm
+b=2cm
+h=2cm
 
 ## Volume for 4 pieces
-v=30.08*2.5*2.5=190.5cm3
-V2=4*190.5=762cm3
+v=0.40 *32=12.8cm3
 
-# Dimensions 3
-l=30.08cm
-b=2.5cm
-h=2.5cm
+V2=4 *12.8=51.2cm3
 
-## Volume for 4 pieces
-v=30.08*2.5*2.5=190.5cm3
-V2=4*190.5=762cm3
-
-Total Volume of wooden=1143+762+762=2667cm3
+Total Volume of wooden=57.12+56.2+51.2=164.52cm3
 
 ## Mass Calculations
 Density=mass/volume
+
 mass=Density * volume
-mass=0.2*2667=533.4g
-mass=1.2kg
+
+mass=7.87 *164.52=129477g=1.29kg
+
+mass=1.29kg
 
 
-## Fiber/Plastic
-#Dimensions 4
-l=45.72cm
-b=2.5cm
-w=2.5cm
+## steel strip
+# Dimensions 
+l=31cm
+b=2.6cm
+
 
 # Volume for 2 pieces
-V4=2*285.75=571.5cm3
+V=31 *2.6=80.6cm3
 
-# Dimensions 5
-l=30.48cm
-b=2.5cm
-w=2.5cm
+mass of the strip=80.6 *7.85=632.7g=0.63kg
 
-# volume for 1 piece
+Total mass=0.632+1.29=1.922kg
 
-V5=190.5cm3
+sand of 0.5kg load
 
-Total volume=190.5+571.5=762cm3
+approximate total mass=2.5kg  
 
 
-mass=Density*volume
-mass=0.92*762=701.04g
-mass=0.7kg
 
-  
-  
