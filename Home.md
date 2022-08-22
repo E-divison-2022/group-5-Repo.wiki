@@ -1,5 +1,5 @@
 # Engineering Exploration E5
-## Welcome to the KLE'S E5-ENGINEERING EXPLORATION
+## Welcome to the KLE'S ENGINEERING EXPLORATION
 ### Staff incharge: Uma Patil
 |Staff incharge|Photo|
 |--------------|-----|
