@@ -40,7 +40,7 @@
 <img src="https://user-images.githubusercontent.com/105476411/172062865-251de838-865d-4c88-9e45-548a3bc910d0.jpeg" width=500 height=500>
 
 ## 2.6.2 Concept 2
-<img src="https://user-images.githubusercontent.com/105476411/172062986-6f7d04e8-2025-43d1-bc8b-ffcfd5f31824.jpg" width=500 height=500>
+<img src="https://github.com/E-divison-2022/group-5-Repo/blob/main/modelvibro.jpeg" width=500 height=500>
 
 ## 2.6.3 Concept 3
 <img src="https://user-images.githubusercontent.com/105476411/172683642-c91339cd-ea08-4aab-802c-45de045f35f4.png" width=500 height=500>
