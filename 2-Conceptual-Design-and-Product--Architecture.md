@@ -10,7 +10,9 @@
 |6|Pushing of unwanted materials to the ground through vibration|
 
 ### 2.2 Function Tree
-![bhavani](https://user-images.githubusercontent.com/105476412/172414630-ba2aed16-82b8-41f0-b5a8-84cbc70e5a9f.png)
+
+![Screenshot (14)](https://user-images.githubusercontent.com/105476412/186110810-30fd598b-1f75-40da-bea1-dc9461d11443.png)
+
 
  ### 2.3 Functional Cluster
 ![funcclustere5](https://user-images.githubusercontent.com/105476412/182362308-227b4760-02f5-4519-ab71-dea2c0d8e1b7.png)
