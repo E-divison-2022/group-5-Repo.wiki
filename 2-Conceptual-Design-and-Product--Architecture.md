@@ -33,7 +33,7 @@
 |-----|---------|-----|-----|
 |1|Receiving of sand|<img src="https://user-images.githubusercontent.com/105476632/173495894-5f1595b2-fbb9-4397-b78c-41bace434f2c.png" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476632/173496799-efc961ed-cd11-4766-a8f5-b04199fe00e6.png" width=200 height=200>
 |2|Strainer|<img src="https://user-images.githubusercontent.com/105476412/172182392-3358d71c-55ad-467e-8e9a-577fc32b925b.png" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476632/173497814-2abb8bdd-2948-4f5c-bb9e-19bac8b059a9.png" width=200 height=200>|
-|3|Vibration Functioning through|<img src="https://user-images.githubusercontent.com/105476411/188278403-24e76443-e4bd-4f0f-a525-53f9d5ea75a8.png" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476411/188278461-04a31309-7e50-4693-a900-10885440ae94.png" width=200 height=200>|
+|3|Vibration Functioning through|<img src="https://user-images.githubusercontent.com/105476411/188278403-24e76443-e4bd-4f0f-a525-53f9d5ea75a8.png" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476411/188278544-8743bf0b-7f98-4872-a446-84d3f78fc827.png" width=200 height=200>|
 |4|Collection of sand|<img src="https://user-images.githubusercontent.com/105476632/172216468-7a8cd30a-61c6-42de-b36a-8251c5a75e7d.png" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476632/173498112-9fff7be7-7ae8-4200-853b-9400e5d0ba14.png" width=200 height=200>|
 
 
