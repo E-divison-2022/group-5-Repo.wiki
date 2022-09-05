@@ -37,7 +37,7 @@ Ans:
 2. Engineers shall issue public statements (or information )only in an objective and truthful manner-(cannon-3).
 3. Engineers shall act in such a manner as to uphold and enhance the honour ,integrity and dignity of profession-(cannon-6).    
  
-
+#CASE STUDY
      
 
      
